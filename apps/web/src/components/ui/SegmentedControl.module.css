@@ -1,0 +1,52 @@
+.track {
+  display: flex;
+  gap: 6px;
+  width: fit-content;
+}
+
+.option {
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: var(--text-3);
+}
+
+.optionActive {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.disabled .option {
+  cursor: default;
+}
+
+.disabled .option:not(.optionActive) {
+  opacity: 0.4;
+}
+
+/* ---- sizes ---- */
+
+.md {
+  background: var(--bg-card);
+  padding: 5px;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+}
+
+.md .option {
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 12.5px;
+}
+
+.sm {
+  background: var(--bg-input);
+  padding: 4px;
+  border-radius: 9px;
+}
+
+.sm .option {
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 12px;
+}

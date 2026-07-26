@@ -1,0 +1,129 @@
+.card {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.recurring {
+  background: var(--bg-card-2);
+}
+
+.special {
+  background: var(--bg-input);
+  /* thin outline in the event's own game colour — same --game-color
+   * custom property the game-name text uses, set on the card root. */
+  border-color: var(--game-color);
+}
+
+.gameRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.gameName {
+  /* color is the arbitrary per-game hue color (dotColor(hue) from
+   * @tgs/shared) — the same justified CSS-custom-property exception as
+   * ui/Dot.tsx, threaded via --game-color, never a direct property. */
+  color: var(--game-color);
+  font-size: 10px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.signup {
+  margin-top: -9px;
+  min-width: 45px;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 15px;
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.timeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.tag {
+  flex: none;
+}
+
+.time {
+  font-size: 10.5px;
+  color: var(--text-3);
+  flex: 1;
+  min-width: 0;
+}
+
+.spotsLeft {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--warning-text-2);
+  margin-bottom: 4px;
+}
+
+.spotsLeftDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--warning-text-2);
+  flex: none;
+}
+
+.noSpotsLeft {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--danger-text-2);
+  margin-bottom: 4px;
+}
+
+.noSpotsLeftDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--danger-text-2);
+  flex: none;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.bottomRowEnd {
+  justify-content: flex-end;
+}
+
+.price {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 12px;
+}

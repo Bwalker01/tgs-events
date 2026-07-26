@@ -1,0 +1,231 @@
+.card {
+  width: 428px;
+  max-width: 100%;
+}
+
+/* ---- new-booking banner ---- */
+
+.newBanner {
+  padding: 16px 20px;
+  background: oklch(0.24 0.05 150);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.newBannerHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.newBannerCheck {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--success-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: var(--success-text-2);
+}
+
+.newBannerTitle {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 14px;
+}
+
+.newBannerDesc {
+  font-size: 11.5px;
+  color: var(--text-2);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.copyLinkBtn {
+  width: 100%;
+  padding: 9px;
+  background: var(--border);
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---- header ---- */
+
+.header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.headerLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.headerTitle {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 17px;
+}
+
+/* ---- body ---- */
+
+.body {
+  padding: 20px;
+}
+
+.dateBox {
+  padding: 14px;
+  background: var(--bg-input);
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.dateText {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.attendeesHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.attendeesLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dim);
+  letter-spacing: 0.03em;
+}
+
+.editToggleBtn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.attendeesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.primaryRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--bg-card-2);
+  border-radius: 9px;
+  border: 1px solid var(--border-subtle);
+}
+
+.primaryName {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.primaryTag {
+  font-family: var(--font-mono);
+  margin-left: auto;
+  font-size: 10.5px;
+  color: var(--text-dim);
+}
+
+.attendeeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attendeeInput {
+  flex: 1;
+  padding: 10px 12px;
+  background: var(--bg-card-2);
+  border: 1px solid var(--border-subtle);
+  border-radius: 9px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+/* ---- status banner ---- */
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.statusLabel {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.statusCancelled {
+  background: oklch(0.28 0.014 250);
+}
+
+.statusCancelled .statusLabel {
+  color: oklch(0.6 0.012 250);
+}
+
+.statusFree,
+.statusPaid {
+  background: var(--success-bg);
+}
+
+.statusFree .statusLabel,
+.statusPaid .statusLabel {
+  color: var(--success-text);
+}
+
+.statusUnpaid {
+  background: var(--warning-bg);
+}
+
+.statusUnpaid .statusLabel {
+  color: var(--warning-text);
+}
+
+/* ---- cancel section ---- */
+
+.cancelPair {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.cancelPairBtn {
+  flex: 1;
+}
+
+.cancelBookingBtn {
+  margin-bottom: 10px;
+}
+
+.cancelledNote {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--danger-text-2);
+  margin-bottom: 10px;
+}

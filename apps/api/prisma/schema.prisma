@@ -1,0 +1,91 @@
+// Prisma schema for The Grand Strategium booking system.
+// See uploads/game-store-booking-system-design-doc.md (design prototype) for the source spec.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// One row per game (not per organiser). Holds the shared unguessable
+// organiser token. No schedule info lives here — a game's recurring slot is
+// just an Event (type=RECURRING) like any other, created via the organiser
+// events screen after the game exists.
+model Game {
+  id             String   @id @default(cuid())
+  name           String
+  hue            Int // oklch hue used for the game's colour dot across the UI
+  organiserToken String   @unique
+  contacts       String // comma-separated organiser contact names/numbers
+  createdAt      DateTime @default(now())
+
+  events Event[]
+}
+
+enum EventType {
+  RECURRING
+  SPECIAL
+}
+
+// Both recurring templates and special events live here, per the design
+// doc: "a recurring weekly event and a special event can run on the same
+// day... They do not override or replace each other."
+model Event {
+  id        String    @id @default(cuid())
+  gameId    String
+  game      Game      @relation(fields: [gameId], references: [id])
+  type      EventType
+  title     String
+  dayOfWeek Int? // set when type=RECURRING (0=Mon..6=Sun)
+  date      DateTime? // set when type=SPECIAL
+  time      String
+  capacity  Int? // null = open seating (always null for RECURRING)
+  price     Int? // whole pounds GBP; null = free
+  portalLink String?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  signups Signup[]
+}
+
+enum PaymentStatus {
+  UNPAID
+  PAID_ONLINE
+  PAID_IN_STORE
+}
+
+model Signup {
+  id              String        @id @default(cuid())
+  eventId         String
+  event           Event         @relation(fields: [eventId], references: [id])
+  primaryName     String
+  primaryPhone    String
+  primaryPlayerId String?
+  paymentStatus   PaymentStatus @default(UNPAID)
+  manageToken     String        @unique
+  cancelled       Boolean       @default(false)
+  createdAt       DateTime      @default(now())
+
+  attendees Attendee[]
+}
+
+// One row per named attendee beyond the primary signer (max 3 per signup,
+// enforced at the API layer).
+model Attendee {
+  id       String @id @default(cuid())
+  signupId String
+  signup   Signup @relation(fields: [signupId], references: [id], onDelete: Cascade)
+  name     String
+}
+
+// Real server-side session for the shop-owner admin login (replaces a static
+// password-derived cookie). Opaque token in the cookie, looked up here on
+// every /api/admin/* request so sessions can expire and be revoked.
+model AdminSession {
+  id        String   @id
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+}

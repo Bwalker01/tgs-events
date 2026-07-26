@@ -1,0 +1,15 @@
+.empty {
+  text-align: center;
+}
+
+.sm {
+  padding: 16px 4px;
+  color: var(--text-faint);
+  font-size: 10.5px;
+}
+
+.md {
+  padding: 30px;
+  color: var(--text-dim);
+  font-size: 13px;
+}

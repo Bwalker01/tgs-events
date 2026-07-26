@@ -1,0 +1,80 @@
+.tag {
+  display: inline-block;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* ---- variant base ---- */
+
+.solid {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 6px;
+}
+
+.text {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* ---- solid × tone ---- */
+
+.solid.accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.solid.info {
+  background: var(--info-bg);
+  color: var(--info-text);
+}
+
+.solid.success {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.solid.warning {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.solid.danger {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.solid.neutral {
+  background: var(--bg-card-2);
+  color: var(--text-4);
+}
+
+/* ---- text × tone ---- */
+
+.text.accent {
+  color: var(--accent);
+}
+
+.text.info {
+  color: var(--info-text);
+}
+
+.text.success {
+  color: var(--success-text-2);
+}
+
+.text.warning {
+  color: var(--warning-text-2);
+}
+
+.text.danger {
+  color: var(--danger-text-2);
+}
+
+.text.neutral {
+  color: var(--text-dim);
+}

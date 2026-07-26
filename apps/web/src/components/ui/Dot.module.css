@@ -1,0 +1,18 @@
+.dot {
+  /* color is the one genuinely dynamic value in the app (an arbitrary
+   * per-game oklch string) — threaded in as a CSS custom property, never a
+   * direct style property. See Dot.tsx. */
+  background: var(--dot-color);
+  border-radius: 50%;
+  flex: none;
+}
+
+.sm {
+  width: 6px;
+  height: 6px;
+}
+
+.lg {
+  width: 9px;
+  height: 9px;
+}

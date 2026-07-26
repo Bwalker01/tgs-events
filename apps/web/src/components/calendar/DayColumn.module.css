@@ -1,0 +1,45 @@
+.day {
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+
+.header {
+  padding: 12px 12px 10px;
+  text-align: center;
+  background: var(--bg-card-2);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.headerToday {
+  background: oklch(0.28 0.05 250);
+}
+
+.label {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-4);
+}
+
+.date {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-size: 15px;
+  color: var(--text-4);
+}
+
+.labelToday,
+.dateToday {
+  color: oklch(0.9 0.03 250);
+}
+
+.body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}

@@ -1,0 +1,98 @@
+:root {
+  --bg: oklch(0.13 0.01 250);
+  --bg-header: oklch(0.145 0.011 250);
+  --bg-card: oklch(0.18 0.013 250);
+  --bg-card-2: oklch(0.15 0.011 250);
+  --bg-input: oklch(0.23 0.015 250);
+
+  --border: oklch(0.30 0.016 250);
+  --border-subtle: oklch(0.26 0.014 250);
+  --border-faint: oklch(0.24 0.013 250);
+
+  --text: oklch(0.95 0.005 250);
+  --text-2: oklch(0.85 0.005 250);
+  --text-3: oklch(0.72 0.012 250);
+  --text-4: oklch(0.65 0.012 250);
+  --text-dim: oklch(0.52 0.014 250);
+  --text-faint: oklch(0.45 0.014 250);
+  --text-faintest: oklch(0.4 0.012 250);
+
+  --accent: oklch(0.68 0.15 250);
+  --accent-ink: oklch(0.13 0.02 250);
+
+  --success-bg: oklch(0.26 0.05 150);
+  --success-text: oklch(0.85 0.13 150);
+  --success-text-2: oklch(0.72 0.14 150);
+
+  --danger-bg: oklch(0.28 0.06 25);
+  --danger-text: oklch(0.85 0.13 25);
+  --danger-text-2: oklch(0.75 0.16 25);
+  --danger-border: oklch(0.64 0.19 25);
+
+  --info-bg: oklch(0.28 0.03 250);
+  --info-text: oklch(0.75 0.1 250);
+
+  --warning-bg: oklch(0.3 0.05 85);
+  --warning-text: oklch(0.85 0.13 85);
+  --warning-text-2: oklch(0.8 0.14 85);
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-ibm-plex-sans), sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+
+  color-scheme: dark;
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+::placeholder {
+  color: var(--text-faint);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}

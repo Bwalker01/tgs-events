@@ -1,0 +1,6 @@
+{
+  "watch": ["src", "../../packages/shared/src", "next.config.ts"],
+  "ext": "ts,tsx,css,json",
+  "ignore": [".next/**", "node_modules/**"],
+  "exec": "next dev"
+}

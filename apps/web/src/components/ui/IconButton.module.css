@@ -1,0 +1,52 @@
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  flex: none;
+  padding: 0;
+}
+
+/* ---- sizes ---- */
+
+.sm {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.md {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+/* ---- tones ---- */
+
+.neutral {
+  background: var(--bg-card-2);
+  color: var(--text-4);
+}
+
+.accent {
+  background: var(--bg-card-2);
+  color: var(--accent);
+}
+
+.warning {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.success {
+  background: var(--success-bg);
+  color: var(--success-text-2);
+}
+
+.danger {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
